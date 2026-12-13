@@ -1,0 +1,6 @@
+Верифікація дефектів модуля — рядки expected/but was (v2, 13.12.2026)
+docs/sprint5/surefire-v2/ua.kpi.tzyapz.personal.PayrollCalculatorTest.txt:ua.kpi.tzyapz.personal.PayrollCalculatorTest.hourlyRateIsMonthlyDividedBy168(String, String)[2] -- Time elapsed: 0.002 s <<< FAILURE!
+docs/sprint5/surefire-v2/ua.kpi.tzyapz.personal.EmployeeValidatorTest.txt:ua.kpi.tzyapz.personal.EmployeeValidatorTest.minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[3] -- Time elapsed: 0.001 s <<< FAILURE!
+docs/sprint5/surefire-v2/ua.kpi.tzyapz.personal.EmployeeValidatorTest.txt-org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+docs/sprint5/surefire-v2/ua.kpi.tzyapz.personal.EmployeeValidatorTest.txt:ua.kpi.tzyapz.personal.EmployeeValidatorTest.minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[5] -- Time elapsed: 0.001 s <<< FAILURE!
+docs/sprint5/surefire-v2/ua.kpi.tzyapz.personal.EmployeeValidatorTest.txt-org.opentest4j.AssertionFailedError: expected: <false> but was: <true>

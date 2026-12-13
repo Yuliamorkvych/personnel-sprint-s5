@@ -1,0 +1,12 @@
+BUG-013 — фрагмент звітів Surefire (13.12.2026)
+
+== v1 (surefire-v1/ua.kpi.tzyapz.personal.LeaveCalculatorTest.txt) ==
+Tests run: 25, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.126 s <<< FAILURE! -- in ua.kpi.tzyapz.personal.LeaveCalculatorTest
+testcase name="canRequestBoundaries(int, int, boolean)[1]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.015"/
+   → без <failure>: PASSED
+
+== v2 (surefire-v2/ua.kpi.tzyapz.personal.LeaveCalculatorTest.txt) ==
+ua.kpi.tzyapz.personal.LeaveCalculatorTest.canRequestBoundaries(int, int, boolean)[1] -- Time elapsed: 0.016 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+--

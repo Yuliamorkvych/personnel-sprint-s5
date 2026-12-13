@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.068" tests="30" errors="0" skipped="0" failures="2">
+  <testcase name="validEmailsAccepted(String)[1]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.004"/>
+  <testcase name="validEmailsAccepted(String)[2]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="validEmailsAccepted(String)[3]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="validEmailsAccepted(String)[4]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="validateMissingDateThrows" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[1]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[2]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[3]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[4]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[5]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[6]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[7]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[8]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="invalidEmailsRejected(String)[9]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="taxIdExactlyTenDigits" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[1]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.005"/>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[2]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[3]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001">
+    <failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at ua.kpi.tzyapz.personal.EmployeeValidatorTest.minimumAgeSixteenOnHireDate(EmployeeValidatorTest.java:86)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[4]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[5]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001">
+    <failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at ua.kpi.tzyapz.personal.EmployeeValidatorTest.minimumAgeSixteenOnHireDate(EmployeeValidatorTest.java:86)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="minimumAgeSixteenOnHireDate(LocalDate, LocalDate, boolean)[6]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="hireDateNotInFuture" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="validateAllWrongReturnsAllCodes" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="validateAllCorrectReturnsEmpty" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="taxIdWithOtherSymbolsRejected(String)[1]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="taxIdWithOtherSymbolsRejected(String)[2]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="taxIdWithOtherSymbolsRejected(String)[3]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+  <testcase name="taxIdWithOtherSymbolsRejected(String)[4]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="taxIdWithOtherSymbolsRejected(String)[5]" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.001"/>
+  <testcase name="validateOnlyEmailWrong" classname="ua.kpi.tzyapz.personal.EmployeeValidatorTest" time="0.0"/>
+</testsuite>

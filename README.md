@@ -1,19 +1,19 @@
-﻿# Персонал+ — автотести продукту «Персонал+» (Команда E, ФБ-45, спринт 4)
-Дисципліна «Технології забезпечення якості програмних засобів», командний формат, спринт 4.
+﻿# Персонал+ — автотести продукту «Персонал+» (Команда E, ФБ-45, спринти 4–5)
+Дисципліна «Технології забезпечення якості програмних засобів», командний формат, спринти 4–5.
 Продукт: П3 «Персонал+» (slug `personal`). Demo: https://opensource-demo.orangehrmlive.com. Досьє якості: https://github.com/alinabez700-afk/-Personnel-sprint/tree/main/docs.
 
 ## Склад команди і ролі
 | ПІБ | GitHub | Роль С4 | Роль С5 |
 |-----|--------|---------|---------|
-| Безугла Аліна | @alinabez700-afk | Керівник тестування + Скрам-майстер/рецензент | <за графіком> |
-| Вилінська Злата | @zlatavylinska-cmd | Інженер з тестування (SDET) | <за графіком> |
-| Морквич Юлія | @Yuliamorkvych | Тест-аналітик | <за графіком> |
+| Безугла Аліна | @alinabez700-afk | Керівник тестування + Скрам-майстер/рецензент | Тест-аналітик |
+| Вилінська Злата | @zlatavylinska-cmd | Інженер з тестування (SDET) | Керівник тестування + Скрам-майстер/рецензент |
+| Морквич Юлія | @Yuliamorkvych | Тест-аналітик | Інженер з тестування |
 
 ## Вимоги до середовища
 JDK 17 (Temurin), Maven 3.9, Chrome або Firefox (драйвер ставить Selenium Manager; потрібен інтернет під час першого запуску), JUnit 5.10.2, selenium-java 4.21.0.
 
 ## Як зібрати і запустити
-```і
+```
 git clone <URL репозиторію>
 cd <папка>
 mvn clean test                          # лише швидкі юніт-тести (UI з тегом ui вимкнено)
@@ -47,5 +47,18 @@ docs/sprint4/                                    automation, coverage-matrix, ui
 
 ## Версії
 - v1 — спринт 4: тег `v1-sprint4`, результат `mvn test`: `mvn clean test`: Tests run: 72, Failures: 13 (6 дефектів) (з UI: 80 / 13, 19.11.2026); повний протокол — docs/sprint4/surefire-summary.md
+- v2 — спринт 5: модуль `code/modules/personal/v2` (2.0.0), ті самі тести без змін: `cd code/modules/personal/v2 && mvn test -DexcludedGroups=none` → Tests run: 80, Failures: 4 (13.12.2026). Звіти — `docs/sprint5/surefire-v2/`.
 
+## Спринт 5 — регресія і звіт про якість
+Досьє: [`docs/sprint5/`](docs/sprint5/README.md). **Рішення: NO-GO** — регресійний дефект BUG-013 (BL-40) відкритий, pass rate 89,9 % < 90 %.
+| Артефакт | Файл |
+|---|---|
+| План регресії, критерії go/no-go | `docs/sprint5/regression-plan.md` |
+| Журнал регресії (100 кейсів) | `docs/sprint5/regression-log.xlsx` |
+| Матриця простежуваності (39 вимог) | `docs/sprint5/traceability-matrix.xlsx` |
+| Трекер після регресії + BUG-013 | `docs/sprint5/defects-regression.md` |
+| Звіти Surefire v1 / v2 | `docs/sprint5/surefire-v1/`, `docs/sprint5/surefire-v2/` |
+| Звіт про якість продукту | `docs/sprint5/quality-report.pdf` (`.docx`) |
+| Презентація захисту | `docs/sprint5/presentation.pdf` (`.pptx`) |
+| Рецензія, задачі, ретро семестру | `docs/sprint5/review-checklist.md`, `tasks.md`, `retro-semester.md` |
 

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.056" tests="17" errors="0" skipped="0" failures="1">
+  <testcase name="netIsGrossTimes077(String, String)[1]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.013"/>
+  <testcase name="netIsGrossTimes077(String, String)[2]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="netIsGrossTimes077(String, String)[3]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="netIsGrossTimes077(String, String)[4]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="netOfOneKopiyka" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="overtimeUsesRoundedHourlyRate(String, String, String)[1]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="overtimeUsesRoundedHourlyRate(String, String, String)[2]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.004"/>
+  <testcase name="overtimeUsesRoundedHourlyRate(String, String, String)[3]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="overtimeUsesRoundedHourlyRate(String, String, String)[4]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="hourlyRateInvalidInputThrows" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="netRoundsHalfUp" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="netInvalidInputThrows" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="overtimeInvalidInputThrows" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="hourlyRateIsMonthlyDividedBy168(String, String)[1]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.0"/>
+  <testcase name="hourlyRateIsMonthlyDividedBy168(String, String)[2]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.002">
+    <failure message="гроші: 148.81 (1 failure)&#10;	org.opentest4j.AssertionFailedError: очікувалось 148.81, отримано 148.80 ==&gt; expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: 
+гроші: 148.81 (1 failure)
+	org.opentest4j.AssertionFailedError: очікувалось 148.81, отримано 148.80 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2961)
+	at ua.kpi.tzyapz.personal.PayrollCalculatorTest.assertMoney(PayrollCalculatorTest.java:32)
+	at ua.kpi.tzyapz.personal.PayrollCalculatorTest.hourlyRateIsMonthlyDividedBy168(PayrollCalculatorTest.java:71)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: очікувалось 148.81, отримано 148.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at ua.kpi.tzyapz.personal.PayrollCalculatorTest.lambda$assertMoney$0(PayrollCalculatorTest.java:33)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 36 more
+]]></failure>
+  </testcase>
+  <testcase name="hourlyRateIsMonthlyDividedBy168(String, String)[3]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+  <testcase name="hourlyRateIsMonthlyDividedBy168(String, String)[4]" classname="ua.kpi.tzyapz.personal.PayrollCalculatorTest" time="0.001"/>
+</testsuite>
