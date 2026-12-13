@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.103" tests="25" errors="0" skipped="0" failures="1">
+  <testcase name="durationInvalidInputThrows" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.009"/>
+  <testcase name="carryOverNegativeThrows" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.005"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[1]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.016">
+    <failure message="expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at ua.kpi.tzyapz.personal.LeaveCalculatorTest.canRequestBoundaries(LeaveCalculatorTest.java:96)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="canRequestBoundaries(int, int, boolean)[2]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[3]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.002"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[4]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[5]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[6]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="canRequestBoundaries(int, int, boolean)[7]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="accruedNegativeMonthsThrows" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="durationSkipsWeekends" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[1]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[2]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[3]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.002"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[4]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[5]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="carryOverIsCappedAtFive(int, int)[6]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[1]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[2]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.002"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[3]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[4]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[5]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+  <testcase name="accruedIsTwoPerMonthCappedAt24(int, int)[6]" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+  <testcase name="durationWeekendOnlyIsZero" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.001"/>
+  <testcase name="durationWithinWorkWeek" classname="ua.kpi.tzyapz.personal.LeaveCalculatorTest" time="0.0"/>
+</testsuite>
